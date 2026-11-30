@@ -14,45 +14,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇮🇷 IR 02 - hrd900
-  type: vless
-  server: 37.32.44.76
-  port: 443
-  uuid: deadfa24-decd-53ed-b188-17df774f2c56
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: asset.aparat.com
-  network: ws
-  ws-opts:
-    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
-    headers:
-      Host: vod.ufduiudud.site
-- name: 🇮🇷 IR 03 - hrd900
-  type: vmess
-  server: Ir.wbzo.ir
-  port: 2030
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇷 IR 01 - hrd900
-  - 🇮🇷 IR 02 - hrd900
-  - 🇮🇷 IR 03 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇷 IR 01 - hrd900
-  - 🇮🇷 IR 02 - hrd900
-  - 🇮🇷 IR 03 - hrd900
 rules:
 - MATCH,PROXIES
