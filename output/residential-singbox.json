@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - hrd900",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
-        "🇩🇪 德国 (Germany) 03 (家宽) - hrd900"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hrd900"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - hrd900",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
-        "🇩🇪 德国 (Germany) 03 (家宽) - hrd900"
+        "🇯🇵 日本 (Japan) 01 (家宽) - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
