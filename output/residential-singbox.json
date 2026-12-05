@@ -6,22 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 PL 01 - hrd900",
-        "🇵🇱 PL 02 - hrd900",
-        "🇵🇱 PL 03 - hrd900",
-        "🇵🇱 PL 04 - hrd900",
-        "🇵🇱 PL 05 - hrd900"
+        "🇺🇸 美国 (United States) 01 (家宽) - hrd900",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
+        "🇩🇪 德国 (Germany) 03 (家宽) - hrd900"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 PL 01 - hrd900",
-        "🇵🇱 PL 02 - hrd900",
-        "🇵🇱 PL 03 - hrd900",
-        "🇵🇱 PL 04 - hrd900",
-        "🇵🇱 PL 05 - hrd900"
+        "🇺🇸 美国 (United States) 01 (家宽) - hrd900",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
+        "🇩🇪 德国 (Germany) 03 (家宽) - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
