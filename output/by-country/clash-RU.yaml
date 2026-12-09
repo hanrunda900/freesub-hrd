@@ -4,30 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 FI 01 - hrd900
+- name: 🇷🇺 俄罗斯 (Russia) 01 - hrd900
   type: vless
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  server: 81.177.219.9
+  port: 443
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
+  servername: qospnctxoflmacqsro.fcloudservices.site
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 FI 01 - hrd900
+  - 🇷🇺 俄罗斯 (Russia) 01 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 FI 01 - hrd900
+  - 🇷🇺 俄罗斯 (Russia) 01 - hrd900
 rules:
 - MATCH,PROXIES
