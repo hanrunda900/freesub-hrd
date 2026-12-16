@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 02 - hrd900
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,84 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 04 - hrd900
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 05 - hrd900
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 06 - hrd900
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 07 - hrd900
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 08 - hrd900
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 09 - hrd900
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 10 - hrd900
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,13 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - hrd900
   - 🇱🇻 LV 02 - hrd900
   - 🇱🇻 LV 03 - hrd900
-  - 🇱🇻 LV 04 - hrd900
-  - 🇱🇻 LV 05 - hrd900
-  - 🇱🇻 LV 06 - hrd900
-  - 🇱🇻 LV 07 - hrd900
-  - 🇱🇻 LV 08 - hrd900
-  - 🇱🇻 LV 09 - hrd900
-  - 🇱🇻 LV 10 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,12 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - hrd900
   - 🇱🇻 LV 02 - hrd900
   - 🇱🇻 LV 03 - hrd900
-  - 🇱🇻 LV 04 - hrd900
-  - 🇱🇻 LV 05 - hrd900
-  - 🇱🇻 LV 06 - hrd900
-  - 🇱🇻 LV 07 - hrd900
-  - 🇱🇻 LV 08 - hrd900
-  - 🇱🇻 LV 09 - hrd900
-  - 🇱🇻 LV 10 - hrd900
 rules:
 - MATCH,PROXIES
