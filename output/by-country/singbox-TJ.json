@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - hrd900",
+        "🇹🇯 TJ 02 - hrd900",
+        "🇹🇯 TJ 03 - hrd900",
+        "🇹🇯 TJ 04 - hrd900",
+        "🇹🇯 TJ 05 - hrd900"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - hrd900",
+        "🇹🇯 TJ 02 - hrd900",
+        "🇹🇯 TJ 03 - hrd900",
+        "🇹🇯 TJ 04 - hrd900",
+        "🇹🇯 TJ 05 - hrd900"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
