@@ -15,23 +15,14 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 02 - hrd900
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.1
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - hrd900
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 04 - hrd900
   type: vless
   server: 144.31.171.12
   port: 443
@@ -40,7 +31,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 05 - hrd900
+- name: 🇵🇱 PL 04 - hrd900
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -50,28 +41,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 06 - hrd900
+  servername: 178.95.224.8
+- name: 🇵🇱 PL 05 - hrd900
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.1
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - hrd900
-  type: vmess
-  server: 178.95.224.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 08 - hrd900
+- name: 🇵🇱 PL 06 - hrd900
   type: vless
   server: 144.31.171.1
   port: 443
@@ -80,17 +60,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - hrd900
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇵🇱 PL 07 - hrd900
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 08 - hrd900
+  type: vless
+  server: 144.31.171.12
+  port: 443
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09 - hrd900
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 10 - hrd900
   type: vless
   server: 144.31.171.12
@@ -101,24 +97,6 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 11 - hrd900
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 12 - hrd900
-  type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 13 - hrd900
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -128,18 +106,16 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 14 - hrd900
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  servername: None
+- name: 🇵🇱 PL 12 - hrd900
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: pl2.omgcloud.ru
 proxy-groups:
 - name: PROXIES
   type: select
@@ -157,8 +133,6 @@ proxy-groups:
   - 🇵🇱 PL 10 - hrd900
   - 🇵🇱 PL 11 - hrd900
   - 🇵🇱 PL 12 - hrd900
-  - 🇵🇱 PL 13 - hrd900
-  - 🇵🇱 PL 14 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -176,7 +150,5 @@ proxy-groups:
   - 🇵🇱 PL 10 - hrd900
   - 🇵🇱 PL 11 - hrd900
   - 🇵🇱 PL 12 - hrd900
-  - 🇵🇱 PL 13 - hrd900
-  - 🇵🇱 PL 14 - hrd900
 rules:
 - MATCH,PROXIES
