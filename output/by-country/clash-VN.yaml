@@ -26,6 +26,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇻🇳 VN 04 - hrd900
+  type: ss
+  server: 171.244.3.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -34,6 +41,7 @@ proxy-groups:
   - 🇻🇳 VN 01 - hrd900
   - 🇻🇳 VN 02 - hrd900
   - 🇻🇳 VN 03 - hrd900
+  - 🇻🇳 VN 04 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -42,5 +50,6 @@ proxy-groups:
   - 🇻🇳 VN 01 - hrd900
   - 🇻🇳 VN 02 - hrd900
   - 🇻🇳 VN 03 - hrd900
+  - 🇻🇳 VN 04 - hrd900
 rules:
 - MATCH,PROXIES
