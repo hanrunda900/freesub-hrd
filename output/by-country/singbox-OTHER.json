@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - hrd900",
-        "🇦🇱 AL 02 - hrd900",
-        "🇦🇱 AL 03 - hrd900",
-        "🇦🇱 AL 04 - hrd900",
-        "🇦🇱 AL 05 - hrd900"
+        "🌐 其他地区 (Other) 01 - hrd900"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - hrd900",
-        "🇦🇱 AL 02 - hrd900",
-        "🇦🇱 AL 03 - hrd900",
-        "🇦🇱 AL 04 - hrd900",
-        "🇦🇱 AL 05 - hrd900"
+        "🌐 其他地区 (Other) 01 - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
