@@ -6,14 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - hrd900"
+        "🇦🇱 AL 01 - hrd900",
+        "🇦🇱 AL 02 - hrd900",
+        "🇦🇱 AL 03 - hrd900",
+        "🇦🇱 AL 04 - hrd900",
+        "🇦🇱 AL 05 - hrd900"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - hrd900"
+        "🇦🇱 AL 01 - hrd900",
+        "🇦🇱 AL 02 - hrd900",
+        "🇦🇱 AL 03 - hrd900",
+        "🇦🇱 AL 04 - hrd900",
+        "🇦🇱 AL 05 - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
