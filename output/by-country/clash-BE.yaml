@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - hrd900
   type: vmess
-  server: 188.191.111.28
+  server: 188.191.111.58
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,10 +14,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇧🇪 BE 02 - hrd900
   type: ss
-  server: 188.191.111.59
+  server: 82.152.192.60
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,10 +32,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.177
 - name: 🇧🇪 BE 04 - hrd900
   type: vmess
-  server: 82.152.192.209
+  server: 82.152.192.161
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,10 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.209
+  servername: 82.152.192.161
 - name: 🇧🇪 BE 05 - hrd900
   type: vmess
-  server: 188.191.111.58
+  server: 188.191.111.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,18 +54,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.58
+  servername: ''
 - name: 🇧🇪 BE 06 - hrd900
-  type: vmess
-  server: 82.152.192.209
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 188.191.111.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.209
 - name: 🇧🇪 BE 07 - hrd900
   type: vmess
   server: 188.191.111.38
@@ -79,7 +75,25 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 08 - hrd900
   type: vmess
-  server: 82.152.192.177
+  server: 188.191.111.16
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - hrd900
+  type: ss
+  server: 188.191.111.19
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 10 - hrd900
+  type: vmess
+  server: 82.152.192.217
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,10 +101,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.177
-- name: 🇧🇪 BE 09 - hrd900
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 11 - hrd900
   type: vmess
-  server: 82.152.192.79
+  server: 188.191.111.28
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -99,7 +113,91 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 10 - hrd900
+- name: 🇧🇪 BE 12 - hrd900
+  type: vmess
+  server: 82.152.192.207
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 13 - hrd900
+  type: vmess
+  server: 188.191.111.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 14 - hrd900
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 15 - hrd900
+  type: vmess
+  server: 188.191.111.26
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - hrd900
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 17 - hrd900
+  type: vmess
+  server: 82.152.192.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 18 - hrd900
+  type: ss
+  server: 188.191.111.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 19 - hrd900
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 20 - hrd900
   type: vmess
   server: 82.152.192.209
   port: 1270
@@ -110,13 +208,269 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.209
-- name: 🇧🇪 BE 11 - hrd900
+- name: 🇧🇪 BE 21 - hrd900
+  type: vmess
+  server: 82.152.192.45
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 22 - hrd900
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 23 - hrd900
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 24 - hrd900
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 25 - hrd900
   type: ss
-  server: 188.191.111.29
+  server: 82.152.192.194
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇧🇪 BE 26 - hrd900
+  type: ss
+  server: 188.191.111.49
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 27 - hrd900
+  type: vmess
+  server: 188.191.111.38
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 28 - hrd900
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 29 - hrd900
+  type: vmess
+  server: 82.152.192.223
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 30 - hrd900
+  type: vmess
+  server: 82.152.192.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.225
+- name: 🇧🇪 BE 31 - hrd900
+  type: vmess
+  server: 82.152.192.77
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 32 - hrd900
+  type: vmess
+  server: 82.152.192.191
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 33 - hrd900
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 BE 34 - hrd900
+  type: vmess
+  server: 82.152.192.177
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.177
+- name: 🇧🇪 BE 35 - hrd900
+  type: vmess
+  server: 82.152.192.92
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 36 - hrd900
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
+- name: 🇧🇪 BE 37 - hrd900
+  type: ss
+  server: 82.152.192.95
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇪 BE 38 - hrd900
+  type: vmess
+  server: 82.152.192.108
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 39 - hrd900
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 40 - hrd900
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 41 - hrd900
+  type: vmess
+  server: 82.152.192.217
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.217
+- name: 🇧🇪 BE 42 - hrd900
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 43 - hrd900
+  type: vmess
+  server: 188.191.111.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.58
+- name: 🇧🇪 BE 44 - hrd900
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 45 - hrd900
+  type: vmess
+  server: 82.152.192.209
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.209
 proxy-groups:
 - name: PROXIES
   type: select
@@ -133,6 +487,40 @@ proxy-groups:
   - 🇧🇪 BE 09 - hrd900
   - 🇧🇪 BE 10 - hrd900
   - 🇧🇪 BE 11 - hrd900
+  - 🇧🇪 BE 12 - hrd900
+  - 🇧🇪 BE 13 - hrd900
+  - 🇧🇪 BE 14 - hrd900
+  - 🇧🇪 BE 15 - hrd900
+  - 🇧🇪 BE 16 - hrd900
+  - 🇧🇪 BE 17 - hrd900
+  - 🇧🇪 BE 18 - hrd900
+  - 🇧🇪 BE 19 - hrd900
+  - 🇧🇪 BE 20 - hrd900
+  - 🇧🇪 BE 21 - hrd900
+  - 🇧🇪 BE 22 - hrd900
+  - 🇧🇪 BE 23 - hrd900
+  - 🇧🇪 BE 24 - hrd900
+  - 🇧🇪 BE 25 - hrd900
+  - 🇧🇪 BE 26 - hrd900
+  - 🇧🇪 BE 27 - hrd900
+  - 🇧🇪 BE 28 - hrd900
+  - 🇧🇪 BE 29 - hrd900
+  - 🇧🇪 BE 30 - hrd900
+  - 🇧🇪 BE 31 - hrd900
+  - 🇧🇪 BE 32 - hrd900
+  - 🇧🇪 BE 33 - hrd900
+  - 🇧🇪 BE 34 - hrd900
+  - 🇧🇪 BE 35 - hrd900
+  - 🇧🇪 BE 36 - hrd900
+  - 🇧🇪 BE 37 - hrd900
+  - 🇧🇪 BE 38 - hrd900
+  - 🇧🇪 BE 39 - hrd900
+  - 🇧🇪 BE 40 - hrd900
+  - 🇧🇪 BE 41 - hrd900
+  - 🇧🇪 BE 42 - hrd900
+  - 🇧🇪 BE 43 - hrd900
+  - 🇧🇪 BE 44 - hrd900
+  - 🇧🇪 BE 45 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -149,5 +537,39 @@ proxy-groups:
   - 🇧🇪 BE 09 - hrd900
   - 🇧🇪 BE 10 - hrd900
   - 🇧🇪 BE 11 - hrd900
+  - 🇧🇪 BE 12 - hrd900
+  - 🇧🇪 BE 13 - hrd900
+  - 🇧🇪 BE 14 - hrd900
+  - 🇧🇪 BE 15 - hrd900
+  - 🇧🇪 BE 16 - hrd900
+  - 🇧🇪 BE 17 - hrd900
+  - 🇧🇪 BE 18 - hrd900
+  - 🇧🇪 BE 19 - hrd900
+  - 🇧🇪 BE 20 - hrd900
+  - 🇧🇪 BE 21 - hrd900
+  - 🇧🇪 BE 22 - hrd900
+  - 🇧🇪 BE 23 - hrd900
+  - 🇧🇪 BE 24 - hrd900
+  - 🇧🇪 BE 25 - hrd900
+  - 🇧🇪 BE 26 - hrd900
+  - 🇧🇪 BE 27 - hrd900
+  - 🇧🇪 BE 28 - hrd900
+  - 🇧🇪 BE 29 - hrd900
+  - 🇧🇪 BE 30 - hrd900
+  - 🇧🇪 BE 31 - hrd900
+  - 🇧🇪 BE 32 - hrd900
+  - 🇧🇪 BE 33 - hrd900
+  - 🇧🇪 BE 34 - hrd900
+  - 🇧🇪 BE 35 - hrd900
+  - 🇧🇪 BE 36 - hrd900
+  - 🇧🇪 BE 37 - hrd900
+  - 🇧🇪 BE 38 - hrd900
+  - 🇧🇪 BE 39 - hrd900
+  - 🇧🇪 BE 40 - hrd900
+  - 🇧🇪 BE 41 - hrd900
+  - 🇧🇪 BE 42 - hrd900
+  - 🇧🇪 BE 43 - hrd900
+  - 🇧🇪 BE 44 - hrd900
+  - 🇧🇪 BE 45 - hrd900
 rules:
 - MATCH,PROXIES
