@@ -7,8 +7,7 @@
       "outbounds": [
         "auto",
         "🇨🇴 CO 01 - hrd900",
-        "🇨🇴 CO 02 - hrd900",
-        "🇨🇴 CO 03 - hrd900"
+        "🇨🇴 CO 02 - hrd900"
       ]
     },
     {
@@ -16,8 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇴 CO 01 - hrd900",
-        "🇨🇴 CO 02 - hrd900",
-        "🇨🇴 CO 03 - hrd900"
+        "🇨🇴 CO 02 - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
