@@ -6,21 +6,50 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hrd900
   type: vless
-  server: 188.114.96.3
+  server: 104.21.84.217
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: ws.holograms.media
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /ws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: jp3.yohototo.top
+      Host: ws.holograms.media
 - name: 🌐 其他地区 (Other) 02 - hrd900
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 03 - hrd900
   type: vless
-  server: lay-prairie-corporation-lines.trycloudflare.com
+  server: 162.159.249.219
+  port: 443
+  uuid: b538377e-c372-414d-bd02-becfed21852f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shazam.wbciran.com
+  network: ws
+  ws-opts:
+    path: /trn7TJz
+    headers:
+      Host: shazam.wbciran.com
+- name: 🌐 其他地区 (Other) 04 - hrd900
+  type: vless
+  server: 104.16.230.132
   port: 443
   uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
@@ -32,20 +61,21 @@ proxies:
     path: /AXiiovrXQp
     headers:
       Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🌐 其他地区 (Other) 03 - hrd900
-  type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+- name: 🌐 其他地区 (Other) 05 - hrd900
+  type: vmess
+  server: 104.17.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /ws?ed=2048
     headers:
-      Host: jp3.yohototo.top
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,6 +84,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hrd900
   - 🌐 其他地区 (Other) 02 - hrd900
   - 🌐 其他地区 (Other) 03 - hrd900
+  - 🌐 其他地区 (Other) 04 - hrd900
+  - 🌐 其他地区 (Other) 05 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +94,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - hrd900
   - 🌐 其他地区 (Other) 02 - hrd900
   - 🌐 其他地区 (Other) 03 - hrd900
+  - 🌐 其他地区 (Other) 04 - hrd900
+  - 🌐 其他地区 (Other) 05 - hrd900
 rules:
 - MATCH,PROXIES

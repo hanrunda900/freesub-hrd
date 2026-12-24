@@ -17,24 +17,6 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 02 - hrd900
   type: vmess
-  server: 82.110.60.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 03 - hrd900
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 04 - hrd900
-  type: vmess
   server: 154.47.19.45
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,25 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 05 - hrd900
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
-- name: 🇦🇹 AT 06 - hrd900
-  type: vmess
-  server: 82.110.60.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 07 - hrd900
+- name: 🇦🇹 AT 03 - hrd900
   type: vmess
   server: 82.110.60.26
   port: 1270
@@ -73,51 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 08 - hrd900
-  type: vmess
-  server: 82.110.60.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 09 - hrd900
-  type: vmess
-  server: 82.110.60.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇦🇹 AT 10 - hrd900
-  type: vmess
-  server: 82.110.60.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 11 - hrd900
-  type: vmess
-  server: 31.77.117.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 12 - hrd900
+- name: 🇦🇹 AT 04 - hrd900
   type: vmess
   server: 82.110.60.96
   port: 11371
@@ -128,7 +48,50 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 13 - hrd900
+- name: 🇦🇹 AT 05 - hrd900
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 06 - hrd900
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 07 - hrd900
+  type: vmess
+  server: 82.110.60.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 08 - hrd900
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 09 - hrd900
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.26
+- name: 🇦🇹 AT 10 - hrd900
   type: vmess
   server: 82.110.60.89
   port: 1270
@@ -139,9 +102,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇦🇹 AT 11 - hrd900
+  type: vmess
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 12 - hrd900
+  type: vmess
+  server: 82.110.60.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 13 - hrd900
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇦🇹 AT 14 - hrd900
   type: vmess
-  server: 82.110.60.89
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -149,15 +145,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.89
+  servername: ''
 - name: 🇦🇹 AT 15 - hrd900
-  type: ss
-  server: 31.77.117.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 16 - hrd900
   type: vmess
   server: 82.110.60.33
   port: 11371
@@ -168,7 +157,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇹 AT 17 - hrd900
+- name: 🇦🇹 AT 16 - hrd900
   type: vmess
   server: 95.177.87.56
   port: 11371
@@ -179,6 +168,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇹 AT 17 - hrd900
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
 - name: 🇦🇹 AT 18 - hrd900
   type: vmess
   server: 95.177.87.46
