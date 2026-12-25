@@ -7,7 +7,8 @@
       "outbounds": [
         "auto",
         "🇸🇰 SK 01 - hrd900",
-        "🇸🇰 SK 02 - hrd900"
+        "🇸🇰 SK 02 - hrd900",
+        "🇸🇰 SK 03 - hrd900"
       ]
     },
     {
@@ -15,7 +16,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇰 SK 01 - hrd900",
-        "🇸🇰 SK 02 - hrd900"
+        "🇸🇰 SK 02 - hrd900",
+        "🇸🇰 SK 03 - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
