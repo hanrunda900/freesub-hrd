@@ -6,60 +6,76 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - hrd900
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - hrd900
+  type: vless
+  server: 172.67.67.89
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 02 - hrd900
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 03 - hrd900
-  type: vless
-  server: 104.21.0.1
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 188.114.96.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 04 - hrd900
   type: vless
-  server: 188.114.99.0
+  server: 104.21.90.210
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 05 - hrd900
+  type: vless
+  server: www.hltv.org
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +85,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hrd900
   - 🌐 其他地区 (Other) 03 - hrd900
   - 🌐 其他地区 (Other) 04 - hrd900
+  - 🌐 其他地区 (Other) 05 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +95,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - hrd900
   - 🌐 其他地区 (Other) 03 - hrd900
   - 🌐 其他地区 (Other) 04 - hrd900
+  - 🌐 其他地区 (Other) 05 - hrd900
 rules:
 - MATCH,PROXIES

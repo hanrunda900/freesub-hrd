@@ -16,13 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇱🇺 LU 02 - hrd900
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 LU 03 - hrd900
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -33,6 +26,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇱🇺 LU 03 - hrd900
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 04 - hrd900
+  type: vless
+  server: icook.hk
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +55,7 @@ proxy-groups:
   - 🇱🇺 LU 01 - hrd900
   - 🇱🇺 LU 02 - hrd900
   - 🇱🇺 LU 03 - hrd900
+  - 🇱🇺 LU 04 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +64,6 @@ proxy-groups:
   - 🇱🇺 LU 01 - hrd900
   - 🇱🇺 LU 02 - hrd900
   - 🇱🇺 LU 03 - hrd900
+  - 🇱🇺 LU 04 - hrd900
 rules:
 - MATCH,PROXIES
