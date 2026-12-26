@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇬 NG 01 - hrd900",
-        "🇳🇬 NG 02 - hrd900",
-        "🇳🇬 NG 03 - hrd900"
+        "🇳🇬 NG 01 - hrd900"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇬 NG 01 - hrd900",
-        "🇳🇬 NG 02 - hrd900",
-        "🇳🇬 NG 03 - hrd900"
+        "🇳🇬 NG 01 - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
