@@ -6,16 +6,18 @@ log-level: info
 proxies:
 - name: 🇸🇨 SC 01 - hrd900
   type: vless
-  server: 196.196.148.227
+  server: 185.18.250.2
   port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: b792e0ce-39c4-4d50-b83f-9080139bf3e0
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
+  servername: worker3.najefe48575.workers.dev
+  network: ws
+  ws-opts:
+    path: /ZSwEHuFy9lC7zgDp
+    headers:
+      Host: worker3.najefe48575.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
