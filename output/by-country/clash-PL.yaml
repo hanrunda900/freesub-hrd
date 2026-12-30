@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - hrd900
   type: vmess
-  server: 178.95.224.15
+  server: 178.95.224.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,8 +14,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇵🇱 PL 02 - hrd900
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 03 - hrd900
   type: vmess
   server: 178.95.224.8
   port: 1270
@@ -26,9 +33,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.95.224.8
-- name: 🇵🇱 PL 03 - hrd900
+- name: 🇵🇱 PL 04 - hrd900
   type: vmess
-  server: 178.95.224.6
+  server: 178.95.224.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,14 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 04 - hrd900
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 - name: 🇵🇱 PL 05 - hrd900
   type: ss
   server: 178.95.224.9
@@ -51,20 +51,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇱 PL 06 - hrd900
-  type: vless
-  server: 80.47.13.5
-  port: 8443
-  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl01.importmsk.org
-  network: ws
-  ws-opts:
-    path: /api/v2/stream?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-    headers:
-      Host: pl01.importmsk.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,7 +61,6 @@ proxy-groups:
   - 🇵🇱 PL 03 - hrd900
   - 🇵🇱 PL 04 - hrd900
   - 🇵🇱 PL 05 - hrd900
-  - 🇵🇱 PL 06 - hrd900
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -86,6 +71,5 @@ proxy-groups:
   - 🇵🇱 PL 03 - hrd900
   - 🇵🇱 PL 04 - hrd900
   - 🇵🇱 PL 05 - hrd900
-  - 🇵🇱 PL 06 - hrd900
 rules:
 - MATCH,PROXIES
