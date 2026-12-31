@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - hrd900
   type: vmess
-  server: 82.47.142.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 02 - hrd900
-  type: vmess
   server: 82.47.142.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,9 +15,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.47.142.6
+- name: 🇭🇷 HR 02 - hrd900
+  type: ss
+  server: 79.127.144.65
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇭🇷 HR 03 - hrd900
   type: vmess
-  server: 82.47.142.17
+  server: 82.47.142.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇭🇷 HR 04 - hrd900
   type: vmess
   server: 82.47.142.17
@@ -47,8 +43,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.17
+  servername: None
 - name: 🇭🇷 HR 05 - hrd900
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇭🇷 HR 06 - hrd900
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.17
+- name: 🇭🇷 HR 07 - hrd900
   type: vmess
   server: 82.47.142.6
   port: 11371
@@ -59,7 +77,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇭🇷 HR 06 - hrd900
+- name: 🇭🇷 HR 08 - hrd900
   type: vmess
   server: 82.47.142.8
   port: 1270
@@ -70,24 +88,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.47.142.8
-- name: 🇭🇷 HR 07 - hrd900
-  type: vmess
-  server: 82.47.142.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 08 - hrd900
-  type: ss
-  server: 79.127.144.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
