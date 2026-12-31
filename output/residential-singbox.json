@@ -8,8 +8,9 @@
         "auto",
         "🇯🇵 日本 (Japan) 01 (家宽) - hrd900",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
-        "🇺🇸 美国 (United States) 03 (家宽) - hrd900",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - hrd900"
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - hrd900",
+        "🇺🇸 美国 (United States) 04 (家宽) - hrd900",
+        "🇱🇺 LU 05 (家宽) - hrd900"
       ]
     },
     {
@@ -18,8 +19,9 @@
       "outbounds": [
         "🇯🇵 日本 (Japan) 01 (家宽) - hrd900",
         "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - hrd900",
-        "🇺🇸 美国 (United States) 03 (家宽) - hrd900",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - hrd900"
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - hrd900",
+        "🇺🇸 美国 (United States) 04 (家宽) - hrd900",
+        "🇱🇺 LU 05 (家宽) - hrd900"
       ],
       "url": "https://www.google.com/generate_204"
     },
